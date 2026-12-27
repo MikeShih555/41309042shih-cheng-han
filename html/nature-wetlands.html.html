@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>濕地公園群｜鳳山介紹網站</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#ffead6;--surface:#fffaf3;--ink:#381005;--muted:#6b2d16;--line:#f0ab72;--primary:#bf320a;--primary-deep:#8f1d05;--accent:#c0260c;--secondary:#dd7a06;--chip:#ffd9ae;--bar:linear-gradient(92deg,#7c1804,#a82a07 55%,#c2410c);--highlight:#ffe14d;--shadow:0 10px 30px rgba(160,50,5,.18)}
+@media (prefers-color-scheme:dark){:root{--bg:#2b0f06;--surface:#3d1a0c;--ink:#fff6ec;--muted:#ffd3a8;--line:#7a3a1c;--primary:#ff8a4d;--primary-deep:#ffb37a;--accent:#ffb020;--secondary:#ffb020;--chip:#522410;--shadow:0 10px 30px rgba(0,0,0,.45)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.75;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3,.serif{font-family:"Noto Serif TC","Songti TC",serif;line-height:1.35}
+a{color:var(--primary);text-underline-offset:3px}
+img{max-width:100%;display:block}
+.topbar{position:sticky;top:0;z-index:50;background:var(--bar);color:#fff;box-shadow:0 4px 18px rgba(143,29,5,.35)}
+.topbar-in{max-width:1120px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-family:"Noto Serif TC",serif;font-weight:900;font-size:1.25rem;letter-spacing:.35em;color:#fff;text-decoration:none;padding:6px 2px}
+.brand small{display:block;font-size:.62rem;letter-spacing:.28em;font-weight:400;opacity:.85}
+.mainnav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.mainnav a{color:#fff1de;font-weight:600;text-decoration:none;padding:9px 12px;border-radius:999px;font-size:.95rem;min-height:40px;display:inline-flex;align-items:center}
+.mainnav a:hover,.mainnav a.active{background:rgba(255,210,63,.28);color:#fff;box-shadow:inset 0 0 0 1.5px var(--highlight)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px 64px}
+.hero{position:relative;margin:0 -16px}
+.hero img{width:100%;height:min(62vh,540px);object-fit:cover}
+.hero-cap{position:absolute;left:0;right:0;bottom:0;padding:56px 20px 20px;background:linear-gradient(transparent,rgba(61,12,2,.88));color:#fff}
+.hero-cap .kicker{letter-spacing:.3em;font-size:.85rem;font-weight:700;color:var(--highlight)}
+.hero-cap h1{margin:4px 0 6px;font-size:clamp(2rem,6vw,3.4rem);font-weight:900}
+.hero-cap p{margin:0;max-width:720px;color:#fff}
+.pagehead{padding:34px 0 6px}
+.pagehead .theme{color:var(--accent);font-weight:700;letter-spacing:.22em;font-size:.85rem}
+.pagehead h1{font-size:clamp(1.9rem,5vw,2.8rem);margin:6px 0 8px;font-weight:900;color:var(--primary-deep)}
+.pagehead .lead{color:var(--muted);max-width:780px;font-size:1.05rem;margin:0}
+.subnav{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 6px}
+.subnav a{text-decoration:none;background:var(--chip);color:var(--ink);padding:9px 16px;border-radius:999px;font-weight:600;min-height:42px;display:inline-flex;align-items:center;border:1px solid var(--line)}
+.subnav a.active{background:var(--bar);color:#fff;border-color:#8f1d05;box-shadow:0 4px 14px rgba(201,52,12,.35)}
+.leadimg{margin:22px 0 6px;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.leadimg img{width:100%;height:min(52vh,460px);object-fit:cover}
+figcaption{font-size:.82rem;color:var(--muted);padding:8px 4px 0}
+figure{margin:0}
+section.block{margin-top:38px}
+section.block>h2{font-size:1.55rem;margin:0 0 12px;padding-bottom:8px;border-bottom:4px solid var(--secondary);display:inline-block;color:var(--primary-deep)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+.card img{width:100%;height:200px;object-fit:cover}
+.card .body{padding:16px 18px 18px}
+.card h3{margin:0 0 6px;font-size:1.18rem;color:var(--primary-deep)}
+.card p{margin:0 0 8px;color:var(--muted);font-size:.96rem}
+.card .meta{font-size:.86rem;color:var(--accent);font-weight:600}
+a.card{text-decoration:none;color:inherit}
+a.card:hover{outline:3px solid var(--secondary)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:26px 0 4px}
+.stat{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--secondary);border-radius:14px;padding:16px;text-align:center}
+.stat b{display:block;font-family:"Noto Serif TC",serif;font-size:1.7rem;color:var(--primary)}
+.stat span{font-size:.88rem;color:var(--muted)}
+.timeline{margin:18px 0 0;padding:0;list-style:none}
+.timeline li{display:grid;grid-template-columns:104px 1fr;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.timeline .yr{font-family:"Noto Serif TC",serif;font-weight:900;color:var(--accent);font-size:1.05rem}
+.timeline p{margin:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start;margin-top:16px}
+.two img{border-radius:16px;width:100%;height:100%;max-height:420px;object-fit:cover;box-shadow:var(--shadow)}
+.note{background:var(--chip);border-radius:14px;padding:16px 18px;margin-top:20px;font-size:.94rem}
+.note b{color:var(--primary-deep)}
+.route{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+.route span{background:var(--surface);border:1.5px solid var(--primary);color:var(--primary-deep);font-weight:700;border-radius:999px;padding:8px 14px}
+.route i{color:var(--accent);font-style:normal;font-weight:900}
+table.info{width:100%;border-collapse:collapse;margin-top:14px;background:var(--surface);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+table.info th,table.info td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+table.info th{background:var(--bar);color:#fff;font-family:"Noto Serif TC",serif}
+.author{display:grid;grid-template-columns:340px 1fr;gap:30px;margin-top:24px;align-items:start}
+.author .photo{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.author .photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 22%}
+.author h2{margin:0 0 4px;font-size:2rem;color:var(--primary-deep)}
+.author .role{color:var(--accent);font-weight:700;letter-spacing:.15em}
+.igbtn{display:inline-flex;align-items:center;gap:8px;background:var(--bar);color:#fff;box-shadow:0 6px 18px rgba(201,52,12,.4);text-decoration:none;font-weight:700;padding:12px 22px;border-radius:999px;min-height:48px;margin-top:10px}
+footer{background:var(--bar);color:#fff6ec;margin-top:70px}
+.footer-in{max-width:1120px;margin:0 auto;padding:34px 16px calc(30px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+footer h2{color:#fff;font-size:1.2rem;margin:0 0 12px}
+footer ul{margin:0 0 18px;padding-left:1.2em}
+footer a{color:var(--highlight);font-weight:600}
+footer .credits{font-size:.85rem;color:#fff1de;line-height:1.9}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.tag{background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-weight:700;color:var(--primary-deep)}
+.infogrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:18px}
+.infocard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.infocard .k{font-size:.85rem;color:var(--accent);font-weight:700;letter-spacing:.18em}
+.infocard .v{font-family:"Noto Serif TC",serif;font-size:1.15rem;font-weight:700;margin-top:2px}
+.reason-num{font-family:"Noto Serif TC",serif;font-weight:900;font-size:2rem;color:var(--secondary);line-height:1}
+.contactcard{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:40px 24px;margin-top:26px;text-align:center}
+.contactcard .role{color:var(--accent);font-weight:700;letter-spacing:.25em}
+.contactcard .handle{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(1.9rem,6vw,2.7rem);margin:6px 0 4px;color:var(--primary-deep)}
+.contactcard p{color:var(--muted);margin:0 0 8px}
+.igbtn.big{font-size:1.05rem;padding:14px 32px}
+.contactcard .url{margin-top:16px;font-size:.92rem;word-break:break-all}
+.page{display:none}.page.show{display:block}
+@media(max-width:720px){.two,.author{grid-template-columns:1fr}.timeline li{grid-template-columns:82px 1fr}.hero img{height:52vh}.mainnav{margin-left:0}.brand{letter-spacing:.2em}table.info th,table.info td{padding:10px}}
+::selection{background:var(--highlight);color:#381005}
+:focus-visible{outline:3px solid var(--secondary);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+<a class="brand" href="index.html">鳳山<small>FENGSHAN・KAOHSIUNG</small></a>
+<nav class="mainnav"><a href="index.html">首頁</a><a href="history-overview.html">鳳山歷史</a><a href="food-snacks.html">美食地圖</a><a href="scenery-heritage.html">風景導覽</a><a href="nature-overview.html" class="active">自然風光</a><a href="author-profile.html">作者介紹</a></nav></div></header>
+<main class="wrap"><div class="pagehead"><div class="theme">鳳山自然風光</div><h1>濕地公園群</h1><p class="lead">大東、保安、中崙三座濕地公園沿鳳山溪分布：生態池、原生樹木與水淨化循環，是城市防洪與生態的基礎設施。</p><nav class="subnav"><a href="nature-overview.html">自然特色概述</a><a href="nature-rivers.html">鳳山溪與曹公圳</a><a href="nature-wetlands.html" class="active">濕地公園群</a></nav></div><figure class="leadimg"><img src="images/wetland-trees.jpg" alt="大東濕地公園生態池與樹影"></figure><figcaption>大東濕地公園被稱為「城市版忘憂森林」，高大樹影倒映生態池。</figcaption>
+<section class="block"><h2>三座濕地，一條廊道</h2>
+<p>鳳山的濕地公園群沿鳳山溪分布：市中心的大東濕地公園、中崙社區南側的保安濕地公園，以及中崙濕地公園。它們不只是風景，也是城市的防洪與生態基礎設施——滯洪、淨化水質、營造棲地，同時是居民散步與生態教育的教室。</p>
+<div class="grid">
+<div class="card"><img src="images/wetland-trees.jpg" alt="大東濕地公園高大樹影倒映生態池"><div class="body"><h3>大東濕地公園</h3><p>大東文化藝術中心對面，前身為柴頭埤淤積形成的濕地與中正公園。保留原生樹木，黑板樹、菩提樹以樹穴工法栽植於水面上，棧道環繞，被稱為「城市版忘憂森林」。</p><p class="meta">博愛路 539 巷 41-1 號</p></div></div>
+<div class="card"><img src="images/baoan-wetland.jpg" alt="保安濕地公園夜景，生態池與棧橋"><div class="body"><h3>保安濕地公園</h3><p>位於鳳山溪畔、中崙社區南側，2013 年利用 2.2 公頃公園綠地結合堤岸緩坡改造而成，引入鳳山污水廠回收水營造生態水域。環狀步道、棧橋與解說平台串連水生植物區，獲 2014 年高雄市建築園冶獎與 2016 年國家卓越建設獎。</p><p class="meta">中崙五路至南華一路、過埤路交界一帶・圖為保安濕地公園夜景</p></div></div>
+</div></section>
+<section class="block"><h2>中崙濕地公園與滯洪</h2>
+<p>中崙濕地公園同樣在鳳山溪畔，結合堤岸與公園綠地向外堆疊砌石緩坡，增加排洪斷面、提供滯洪量，兼具防洪與親水功能；污水處理廠回收水放流至濕地，經水生植物與跌水曝氣再次淨化。鳳山另有鳳山圳滯洪池，與濕地公園群一起分擔暴雨時的城市水量。</p>
+<p>2023 年整建啟用的中崙社區河岸步道，把保安濕地公園、中崙圖書館與中崙國中串在一起——濕地就這樣走進社區的日常：晨運、散步、親子生態觀察，都在水邊發生。</p>
+</section>
+<section class="block"><h2>濕地如何淨化城市的水</h2>
+<p>鳳山濕地的水源，很大一部分來自鳳山溪汙水處理場的放流水：先經沉降與曝氣，再由水生植物的根系吸附污染物、挺水植物營造棲地，最後放流回曹公圳或鳳山溪。不同深度的水域、砌石渠道與生態島，讓魚類、鳥類與昆蟲都有棲身之處——一座濕地公園，同時是城市的水循環教室。</p>
+<div class="note"><b>逛濕地小提醒：</b>大東濕地傍晚樹影最美，保安濕地夜間步道燈火倒映水面；請走棧道與步道，不要驚擾棲息的水鳥。</div>
+</section>
+</main>
+<footer><div class="footer-in"><h2>資料來源</h2><ul><li><a href="https://zh.wikipedia.org/zh-tw/%E9%B3%B3%E5%B1%B1%E5%8D%80" target="_blank" rel="noopener">維基百科「鳳山區」</a></li><li><a href="https://smiletaiwan.cw.com.tw/article/9336" target="_blank" rel="noopener">微笑台灣「高雄鳳山一日遊、景點行程推薦」</a></li><li><a href="https://fsdo.kcg.gov.tw/Default.aspx" target="_blank" rel="noopener">鳳山區公所</a></li><li><a href="https://khh.travel/zh-tw/travel/tour/142/" target="_blank" rel="noopener">高雄旅遊網「鳳山古城藝文一日遊」</a></li><li><a href="https://www.kaofarmers.tw/agriculture-treasure-chest/regional-introduction/detail/g64ec540603a7" target="_blank" rel="noopener">型農大聯盟「鳳山古城一日散策」</a></li><li><a href="https://www.taiwan.net.tw/m1.aspx?sNo=0042291&uid=52" target="_blank" rel="noopener">交通部觀光署「鳳山區」小鎮漫遊</a></li><li><a href="https://www.tripadvisor.com.tw/Attractions-g13806573-Activities-Fengshan_Kaohsiung.html" target="_blank" rel="noopener">TripAdvisor 鳳山景點</a></li></ul>
+<p class="credits">圖片來源：東便門、無線電信所（文化部文化資產局）；大東文化藝術中心（交通部觀光署）；衛武營（VERSE 雜誌）、衛武營榕樹廣場（高雄畫刊）；鳳儀書院（波比看世界）；黃埔新村、澄瀾砲台、訓風砲台（Mobile01）；平成砲台（TravelKing 旅遊王）；龍山寺（跟著尼力吃喝玩樂）；打鐵街（蝦蝦瞎遊記）；兵仔市（快樂的過每一天）；中華街夜市（下港女子）；青年夜市、大東濕地公園（大高雄旅遊景點 kaohsiung.tw）；五甲自強夜市（Dcard 美食版）；曹公圳（今傳媒）；大東濕地樹影（葉影瓶）；高雄機廠親子遊樂園區（ARTouch 典藏藝術網）；鳳山體育館（高雄協拍中心）；保安濕地公園（台灣好新聞，高雄市政府水利局提供）；五甲公園（KidsPlay 親子就醬玩）；作者照片由作者本人提供。圖片僅供本課程作業介紹使用。</p>
+<p class="credits">鳳山介紹網站・作者：石承翰（Instagram <a href="https://www.instagram.com/ch.s_55/" target="_blank" rel="noopener">@ch.s_55</a>）・營業時間與開放狀態請以各單位最新公告為準。</p>
+</div></footer>
+</body>
+</html>
